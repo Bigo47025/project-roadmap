@@ -1,193 +1,205 @@
 {
-  "hidden": [
-    "Bigo47025"
+ "hidden": [
+  "Bigo47025"
+ ],
+ "titles": {
+  "gta6-dice-mosaic": "GTA 6 Dice Mosaic",
+  "cosmic-generative-art": "Cosmic Generative Art",
+  "ascii-art-studio": "ASCII Art Studio",
+  "brick-mosaic-maker": "Brick Mosaic Maker",
+  "dice-mosaic-studio": "Dice Mosaic Studio",
+  "greendale-flock-watch": "Greendale Flock Watch",
+  "bengals-playoff-tracker": "Bengals Playoff Tracker",
+  "playstation-trophy-case": "PlayStation Trophy Case",
+  "cosmic-cowboy": "Cosmic Cowboy",
+  "playstation-platinum-guides": "PlayStation Platinum Guides",
+  "disney-trip-estimator": "Disney Trip Estimator",
+  "cosmic-rodeo": "Cosmic Rodeo",
+  "cincinnati-explorer": "Cincinnati Explorer",
+  "beat-lab": "Beat Lab",
+  "golf-tracker": "Golf Score Tracker",
+  "project-roadmap": "Project Roadmap",
+  "fantasy-matchup-lab": "Fantasy Matchup Lab",
+  "budget-tracker": "Budget Tracker",
+  "savings-challenge-maker": "Savings Challenge Maker",
+  "bbq-smoker-planner": "BBQ Smoker Planner",
+  "grok-bot-builder": "Grok Bot Builder",
+  "prompt-builder": "Prompt Builder",
+  "bot-team-map": "Bot Team Map",
+  "disney-quote-generator": "Disney Quote Generator",
+  "disney-who-said-it": "Who Said It? Disney Game",
+  "disney-movie-night-picker": "Disney Movie Night Picker",
+  "cosmic-cowboy-ios": "Cosmic Cowboy for iPhone",
+  "dry-mix-recipe-scaler": "Dry Mix Recipe Scaler",
+  "market-day-checklist": "Market Day Checklist",
+  "gta6-collectibles-tracker": "GTA 6 Collectibles Tracker",
+  "gta6-completion-planner": "GTA 6 Completion Planner",
+  "gta6-garage-tracker": "GTA 6 Garage Tracker",
+  "cosmic-cowboy-recipe-matcher": "Cosmic Cowboy Recipe Matcher",
+  "cosmic-cowboy-flavor-quiz": "Cosmic Cowboy Flavor Quiz",
+  "cosmic-cowboy-gift-box": "Cosmic Cowboy Gift Box Builder",
+  "job-finder-extension": "Job Finder Extension",
+  "job-post-decoder": "Job Post Decoder",
+  "interview-prep-cards": "Interview Prep Cards"
+ },
+ "categories": {
+  "gta6-dice-mosaic": [
+   "Art",
+   "Tools"
   ],
-  "titles": {
-    "gta6-dice-mosaic": "GTA 6 Dice Mosaic",
-    "cosmic-generative-art": "Cosmic Generative Art",
-    "ascii-art-studio": "ASCII Art Studio",
-    "brick-mosaic-maker": "Brick Mosaic Maker",
-    "dice-mosaic-studio": "Dice Mosaic Studio",
-    "greendale-flock-watch": "Greendale Flock Watch",
-    "bengals-playoff-tracker": "Bengals Playoff Tracker",
-    "playstation-trophy-case": "PlayStation Trophy Case",
-    "cosmic-cowboy": "Cosmic Cowboy",
-    "playstation-platinum-guides": "PlayStation Platinum Guides",
-    "disney-trip-estimator": "Disney Trip Estimator",
-    "cosmic-rodeo": "Cosmic Rodeo",
-    "cincinnati-explorer": "Cincinnati Explorer",
-    "beat-lab": "Beat Lab",
-    "golf-tracker": "Golf Score Tracker",
-    "project-roadmap": "Project Roadmap",
-    "fantasy-matchup-lab": "Fantasy Matchup Lab",
-    "budget-tracker": "Budget Tracker",
-    "savings-challenge-maker": "Savings Challenge Maker",
-    "bbq-smoker-planner": "BBQ Smoker Planner",
-    "grok-bot-builder": "Grok Bot Builder",
-    "prompt-builder": "Prompt Builder",
-    "bot-team-map": "Bot Team Map",
-    "disney-quote-generator": "Disney Quote Generator",
-    "disney-who-said-it": "Who Said It? Disney Game",
-    "disney-movie-night-picker": "Disney Movie Night Picker",
-    "cosmic-cowboy-ios": "Cosmic Cowboy for iPhone",
-    "dry-mix-recipe-scaler": "Dry Mix Recipe Scaler",
-    "market-day-checklist": "Market Day Checklist",
-    "gta6-collectibles-tracker": "GTA 6 Collectibles Tracker",
-    "gta6-completion-planner": "GTA 6 Completion Planner",
-    "gta6-garage-tracker": "GTA 6 Garage Tracker",
-    "cosmic-cowboy-recipe-matcher": "Cosmic Cowboy Recipe Matcher",
-    "cosmic-cowboy-flavor-quiz": "Cosmic Cowboy Flavor Quiz",
-    "cosmic-cowboy-gift-box": "Cosmic Cowboy Gift Box Builder"
-  },
-  "categories": {
-    "gta6-dice-mosaic": [
-      "Art",
-      "Tools"
-    ],
-    "cosmic-generative-art": [
-      "Art"
-    ],
-    "ascii-art-studio": [
-      "Art",
-      "Tools"
-    ],
-    "brick-mosaic-maker": [
-      "Art",
-      "Tools"
-    ],
-    "dice-mosaic-studio": [
-      "Art",
-      "Tools"
-    ],
-    "greendale-flock-watch": [
-      "Local"
-    ],
-    "bengals-playoff-tracker": [
-      "Sports",
-      "Local"
-    ],
-    "playstation-trophy-case": [
-      "Games"
-    ],
-    "cosmic-cowboy": [
-      "Local"
-    ],
-    "playstation-platinum-guides": [
-      "Games",
-      "Tools"
-    ],
-    "disney-trip-estimator": [
-      "Tools"
-    ],
-    "cosmic-rodeo": [
-      "Games"
-    ],
-    "cincinnati-explorer": [
-      "Local"
-    ],
-    "beat-lab": [
-      "Tools"
-    ],
-    "golf-tracker": [
-      "Sports",
-      "Tools"
-    ],
-    "project-roadmap": [
-      "Tools"
-    ],
-    "fantasy-matchup-lab": [
-      "Sports",
-      "Tools"
-    ],
-    "budget-tracker": [
-      "Tools"
-    ],
-    "savings-challenge-maker": [
-      "Tools"
-    ],
-    "bbq-smoker-planner": [
-      "Tools"
-    ],
-    "grok-bot-builder": [
-      "Tools"
-    ],
-    "prompt-builder": [
-      "Tools"
-    ],
-    "bot-team-map": [
-      "Tools"
-    ],
-    "disney-quote-generator": [
-      "Games"
-    ],
-    "disney-who-said-it": [
-      "Games"
-    ],
-    "disney-movie-night-picker": [
-      "Games"
-    ],
-    "cosmic-cowboy-ios": [
-      "Local"
-    ],
-    "dry-mix-recipe-scaler": [
-      "Local"
-    ],
-    "market-day-checklist": [
-      "Local"
-    ],
-    "gta6-collectibles-tracker": [
-      "Games"
-    ],
-    "gta6-completion-planner": [
-      "Games"
-    ],
-    "gta6-garage-tracker": [
-      "Games"
-    ],
-    "cosmic-cowboy-recipe-matcher": [
-      "Local"
-    ],
-    "cosmic-cowboy-flavor-quiz": [
-      "Local"
-    ],
-    "cosmic-cowboy-gift-box": [
-      "Local"
-    ]
-  },
-  "pages": {
-    "cosmic-generative-art": "https://bigo47025.github.io/cosmic-generative-art/",
-    "ascii-art-studio": "https://bigo47025.github.io/ascii-art-studio/",
-    "brick-mosaic-maker": "https://bigo47025.github.io/brick-mosaic-maker/",
-    "dice-mosaic-studio": "https://bigo47025.github.io/dice-mosaic-studio/",
-    "greendale-flock-watch": "https://bigo47025.github.io/greendale-flock-watch/",
-    "bengals-playoff-tracker": "https://bigo47025.github.io/bengals-playoff-tracker/",
-    "playstation-trophy-case": "https://bigo47025.github.io/playstation-trophy-case/",
-    "cosmic-cowboy": "https://bigo47025.github.io/cosmic-cowboy/",
-    "playstation-platinum-guides": "https://bigo47025.github.io/playstation-platinum-guides/",
-    "disney-trip-estimator": "https://bigo47025.github.io/disney-trip-estimator/",
-    "cosmic-rodeo": "https://bigo47025.github.io/cosmic-rodeo/",
-    "project-roadmap": "https://bigo47025.github.io/project-roadmap/",
-    "golf-tracker": "https://bigo47025.github.io/golf-tracker/",
-    "fantasy-matchup-lab": "https://bigo47025.github.io/fantasy-matchup-lab/",
-    "budget-tracker": "https://bigo47025.github.io/budget-tracker/",
-    "savings-challenge-maker": "https://bigo47025.github.io/savings-challenge-maker/",
-    "bbq-smoker-planner": "https://bigo47025.github.io/bbq-smoker-planner/",
-    "cincinnati-explorer": "https://bigo47025.github.io/cincinnati-explorer/",
-    "beat-lab": "https://bigo47025.github.io/beat-lab/",
-    "grok-bot-builder": "https://bigo47025.github.io/grok-bot-builder/",
-    "prompt-builder": "https://bigo47025.github.io/prompt-builder/",
-    "bot-team-map": "https://bigo47025.github.io/bot-team-map/",
-    "disney-quote-generator": "https://bigo47025.github.io/disney-quote-generator/",
-    "disney-who-said-it": "https://bigo47025.github.io/disney-who-said-it/",
-    "disney-movie-night-picker": "https://bigo47025.github.io/disney-movie-night-picker/",
-    "cosmic-cowboy-ios": "https://bigo47025.github.io/cosmic-cowboy-ios/",
-    "dry-mix-recipe-scaler": "https://bigo47025.github.io/dry-mix-recipe-scaler/",
-    "market-day-checklist": "https://bigo47025.github.io/market-day-checklist/",
-    "gta6-collectibles-tracker": "https://bigo47025.github.io/gta6-collectibles-tracker/",
-    "gta6-completion-planner": "https://bigo47025.github.io/gta6-completion-planner/",
-    "gta6-garage-tracker": "https://bigo47025.github.io/gta6-garage-tracker/",
-    "cosmic-cowboy-recipe-matcher": "https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/",
-    "cosmic-cowboy-flavor-quiz": "https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/",
-    "cosmic-cowboy-gift-box": "https://bigo47025.github.io/cosmic-cowboy-gift-box/"
-  }
+  "cosmic-generative-art": [
+   "Art"
+  ],
+  "ascii-art-studio": [
+   "Art",
+   "Tools"
+  ],
+  "brick-mosaic-maker": [
+   "Art",
+   "Tools"
+  ],
+  "dice-mosaic-studio": [
+   "Art",
+   "Tools"
+  ],
+  "greendale-flock-watch": [
+   "Local"
+  ],
+  "bengals-playoff-tracker": [
+   "Sports",
+   "Local"
+  ],
+  "playstation-trophy-case": [
+   "Games"
+  ],
+  "cosmic-cowboy": [
+   "Local"
+  ],
+  "playstation-platinum-guides": [
+   "Games",
+   "Tools"
+  ],
+  "disney-trip-estimator": [
+   "Tools"
+  ],
+  "cosmic-rodeo": [
+   "Games"
+  ],
+  "cincinnati-explorer": [
+   "Local"
+  ],
+  "beat-lab": [
+   "Tools"
+  ],
+  "golf-tracker": [
+   "Sports",
+   "Tools"
+  ],
+  "project-roadmap": [
+   "Tools"
+  ],
+  "fantasy-matchup-lab": [
+   "Sports",
+   "Tools"
+  ],
+  "budget-tracker": [
+   "Tools"
+  ],
+  "savings-challenge-maker": [
+   "Tools"
+  ],
+  "bbq-smoker-planner": [
+   "Tools"
+  ],
+  "grok-bot-builder": [
+   "Tools"
+  ],
+  "prompt-builder": [
+   "Tools"
+  ],
+  "bot-team-map": [
+   "Tools"
+  ],
+  "disney-quote-generator": [
+   "Games"
+  ],
+  "disney-who-said-it": [
+   "Games"
+  ],
+  "disney-movie-night-picker": [
+   "Games"
+  ],
+  "cosmic-cowboy-ios": [
+   "Local"
+  ],
+  "dry-mix-recipe-scaler": [
+   "Local"
+  ],
+  "market-day-checklist": [
+   "Local"
+  ],
+  "gta6-collectibles-tracker": [
+   "Games"
+  ],
+  "gta6-completion-planner": [
+   "Games"
+  ],
+  "gta6-garage-tracker": [
+   "Games"
+  ],
+  "cosmic-cowboy-recipe-matcher": [
+   "Local"
+  ],
+  "cosmic-cowboy-flavor-quiz": [
+   "Local"
+  ],
+  "cosmic-cowboy-gift-box": [
+   "Local"
+  ],
+  "job-finder-extension": [
+   "Tools"
+  ],
+  "job-post-decoder": [
+   "Tools"
+  ],
+  "interview-prep-cards": [
+   "Tools"
+  ]
+ },
+ "pages": {
+  "cosmic-generative-art": "https://bigo47025.github.io/cosmic-generative-art/",
+  "ascii-art-studio": "https://bigo47025.github.io/ascii-art-studio/",
+  "brick-mosaic-maker": "https://bigo47025.github.io/brick-mosaic-maker/",
+  "dice-mosaic-studio": "https://bigo47025.github.io/dice-mosaic-studio/",
+  "greendale-flock-watch": "https://bigo47025.github.io/greendale-flock-watch/",
+  "bengals-playoff-tracker": "https://bigo47025.github.io/bengals-playoff-tracker/",
+  "playstation-trophy-case": "https://bigo47025.github.io/playstation-trophy-case/",
+  "cosmic-cowboy": "https://bigo47025.github.io/cosmic-cowboy/",
+  "playstation-platinum-guides": "https://bigo47025.github.io/playstation-platinum-guides/",
+  "disney-trip-estimator": "https://bigo47025.github.io/disney-trip-estimator/",
+  "cosmic-rodeo": "https://bigo47025.github.io/cosmic-rodeo/",
+  "project-roadmap": "https://bigo47025.github.io/project-roadmap/",
+  "golf-tracker": "https://bigo47025.github.io/golf-tracker/",
+  "fantasy-matchup-lab": "https://bigo47025.github.io/fantasy-matchup-lab/",
+  "budget-tracker": "https://bigo47025.github.io/budget-tracker/",
+  "savings-challenge-maker": "https://bigo47025.github.io/savings-challenge-maker/",
+  "bbq-smoker-planner": "https://bigo47025.github.io/bbq-smoker-planner/",
+  "cincinnati-explorer": "https://bigo47025.github.io/cincinnati-explorer/",
+  "beat-lab": "https://bigo47025.github.io/beat-lab/",
+  "grok-bot-builder": "https://bigo47025.github.io/grok-bot-builder/",
+  "prompt-builder": "https://bigo47025.github.io/prompt-builder/",
+  "bot-team-map": "https://bigo47025.github.io/bot-team-map/",
+  "disney-quote-generator": "https://bigo47025.github.io/disney-quote-generator/",
+  "disney-who-said-it": "https://bigo47025.github.io/disney-who-said-it/",
+  "disney-movie-night-picker": "https://bigo47025.github.io/disney-movie-night-picker/",
+  "cosmic-cowboy-ios": "https://bigo47025.github.io/cosmic-cowboy-ios/",
+  "dry-mix-recipe-scaler": "https://bigo47025.github.io/dry-mix-recipe-scaler/",
+  "market-day-checklist": "https://bigo47025.github.io/market-day-checklist/",
+  "gta6-collectibles-tracker": "https://bigo47025.github.io/gta6-collectibles-tracker/",
+  "gta6-completion-planner": "https://bigo47025.github.io/gta6-completion-planner/",
+  "gta6-garage-tracker": "https://bigo47025.github.io/gta6-garage-tracker/",
+  "cosmic-cowboy-recipe-matcher": "https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/",
+  "cosmic-cowboy-flavor-quiz": "https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/",
+  "cosmic-cowboy-gift-box": "https://bigo47025.github.io/cosmic-cowboy-gift-box/"
+ }
 }
