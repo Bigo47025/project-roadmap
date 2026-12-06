@@ -1,0 +1,53 @@
+{
+  "hidden": ["Bigo47025"],
+  "titles": {
+    "gta6-dice-mosaic": "GTA 6 Dice Mosaic",
+    "cosmic-generative-art": "Cosmic Generative Art",
+    "ascii-art-studio": "ASCII Art Studio",
+    "brick-mosaic-maker": "Brick Mosaic Maker",
+    "dice-mosaic-studio": "Dice Mosaic Studio",
+    "greendale-flock-watch": "Greendale Flock Watch",
+    "bengals-playoff-tracker": "Bengals Playoff Tracker",
+    "gaming": "Gaming",
+    "cosmic-cowboy": "Cosmic Cowboy",
+    "platinum-guide-generator": "PlayStation Platinum Guide",
+    "disney-trip-estimator": "Disney Trip Estimator",
+    "cosmic-rodeo": "Cosmic Rodeo",
+    "cincinnati-explorer": "Cincinnati Explorer",
+    "beat-lab": "Beat Lab",
+    "golf-tracker": "Golf Score Tracker",
+    "project-roadmap": "Project Roadmap"
+  },
+  "categories": {
+    "gta6-dice-mosaic": ["Art", "Tools"],
+    "cosmic-generative-art": ["Art"],
+    "ascii-art-studio": ["Art", "Tools"],
+    "brick-mosaic-maker": ["Art", "Tools"],
+    "dice-mosaic-studio": ["Art", "Tools"],
+    "greendale-flock-watch": ["Local"],
+    "bengals-playoff-tracker": ["Sports", "Local"],
+    "gaming": ["Games"],
+    "cosmic-cowboy": ["Local"],
+    "platinum-guide-generator": ["Games", "Tools"],
+    "disney-trip-estimator": ["Tools"],
+    "cosmic-rodeo": ["Games"],
+    "cincinnati-explorer": ["Local"],
+    "beat-lab": ["Tools"],
+    "golf-tracker": ["Sports", "Tools"],
+    "project-roadmap": ["Tools"]
+  },
+  "pages": {
+    "cosmic-generative-art": "https://bigo47025.github.io/cosmic-generative-art/",
+    "ascii-art-studio": "https://bigo47025.github.io/ascii-art-studio/",
+    "brick-mosaic-maker": "https://bigo47025.github.io/brick-mosaic-maker/",
+    "dice-mosaic-studio": "https://bigo47025.github.io/dice-mosaic-studio/",
+    "greendale-flock-watch": "https://bigo47025.github.io/greendale-flock-watch/",
+    "bengals-playoff-tracker": "https://bigo47025.github.io/bengals-playoff-tracker/",
+    "gaming": "https://bigo47025.github.io/gaming/",
+    "cosmic-cowboy": "https://bigo47025.github.io/cosmic-cowboy/",
+    "platinum-guide-generator": "https://bigo47025.github.io/platinum-guide-generator/",
+    "disney-trip-estimator": "https://bigo47025.github.io/disney-trip-estimator/",
+    "project-roadmap": "https://bigo47025.github.io/project-roadmap/",
+    "golf-tracker": "https://bigo47025.github.io/golf-tracker/"
+  }
+}
