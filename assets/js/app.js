@@ -390,8 +390,8 @@
     bind();
     renderFilters();
     Promise.all([
-      getJson("catalog.json").catch(function () { return state.catalog; }),
-      getJson("status.json").catch(function () { return state.status; }),
+      getJson("data/catalog.json").catch(function () { return state.catalog; }),
+      getJson("data/status.json").catch(function () { return state.status; }),
       loadGithubRepos()
     ]).then(function (parts) {
       var catalog = parts[0];

@@ -1,60 +1,89 @@
 {
   "updated": "2026-12-06",
   "milestones": [
-    { "pct": 10, "label": "Started" },
-    { "pct": 40, "label": "Core working" },
-    { "pct": 70, "label": "Tested and documented" },
-    { "pct": 90, "label": "Live" },
-    { "pct": 100, "label": "Verified live" }
+    {
+      "pct": 10,
+      "label": "Started"
+    },
+    {
+      "pct": 40,
+      "label": "Core working"
+    },
+    {
+      "pct": 70,
+      "label": "Tested and documented"
+    },
+    {
+      "pct": 90,
+      "label": "Live"
+    },
+    {
+      "pct": 100,
+      "label": "Verified live"
+    }
   ],
   "projects": [
     {
-      "name": "platinum-guide-generator",
-      "title": "PlayStation Platinum Guide",
+      "name": "playstation-platinum-guides",
+      "title": "PlayStation Platinum Guides",
       "description": "Pick a PS4 or PS5 game and get a step-by-step platinum trophy roadmap, with missables flagged, a difficulty and hours estimate, and a checklist that saves your progress.",
-      "categories": ["Games", "Tools"],
-      "pct": 0,
-      "status": "In progress"
+      "categories": [
+        "Games",
+        "Tools"
+      ],
+      "pct": 100,
+      "status": "Verified live"
     },
     {
       "name": "disney-trip-estimator",
       "title": "Disney Trip Estimator",
       "description": "Pick a park, resort, dates, tickets and dining to get an itemized low, typical and high estimate, then open Disney's own site for the official quote.",
-      "categories": ["Tools"],
-      "pct": 0,
-      "status": "In progress"
+      "categories": [
+        "Tools"
+      ],
+      "pct": 100,
+      "status": "Verified live"
     },
     {
       "name": "cosmic-rodeo",
       "title": "Cosmic Rodeo",
       "description": "A retro arcade game where you defend the ranch from flying saucers.",
-      "categories": ["Games"],
-      "pct": 0,
-      "status": "In progress"
+      "categories": [
+        "Games"
+      ],
+      "pct": 100,
+      "status": "Verified live"
     },
     {
       "name": "cincinnati-explorer",
       "title": "Cincinnati Explorer",
       "description": "An interactive map of parks, bridges and landmarks around Greater Cincinnati.",
-      "categories": ["Local"],
-      "pct": 0,
-      "status": "In progress"
+      "categories": [
+        "Local"
+      ],
+      "pct": 100,
+      "status": "Verified live"
     },
     {
       "name": "beat-lab",
       "title": "Beat Lab",
       "description": "A drum machine and synth you can play in the browser.",
-      "categories": ["Tools"],
-      "pct": 0,
-      "status": "In progress"
+      "categories": [
+        "Tools"
+      ],
+      "pct": 100,
+      "status": "Verified live"
     },
     {
       "name": "golf-tracker",
       "title": "Golf Score Tracker",
       "description": "Keep score hole by hole, then review history, stats and an unofficial handicap estimate.",
-      "categories": ["Sports", "Tools"],
-      "pct": 0,
-      "status": "In progress"
+      "categories": [
+        "Sports",
+        "Tools"
+      ],
+      "pct": 100,
+      "status": "Verified live"
     }
   ]
 }
