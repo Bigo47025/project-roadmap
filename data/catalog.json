@@ -22,7 +22,22 @@
     "fantasy-matchup-lab": "Fantasy Matchup Lab",
     "budget-tracker": "Budget Tracker",
     "savings-challenge-maker": "Savings Challenge Maker",
-    "bbq-smoker-planner": "BBQ Smoker Planner"
+    "bbq-smoker-planner": "BBQ Smoker Planner",
+    "grok-bot-builder": "Grok Bot Builder",
+    "prompt-builder": "Prompt Builder",
+    "bot-team-map": "Bot Team Map",
+    "disney-quote-generator": "Disney Quote Generator",
+    "disney-who-said-it": "Who Said It? Disney Game",
+    "disney-movie-night-picker": "Disney Movie Night Picker",
+    "cosmic-cowboy-ios": "Cosmic Cowboy for iPhone",
+    "dry-mix-recipe-scaler": "Dry Mix Recipe Scaler",
+    "market-day-checklist": "Market Day Checklist",
+    "gta6-collectibles-tracker": "GTA 6 Collectibles Tracker",
+    "gta6-completion-planner": "GTA 6 Completion Planner",
+    "gta6-garage-tracker": "GTA 6 Garage Tracker",
+    "cosmic-cowboy-recipe-matcher": "Cosmic Cowboy Recipe Matcher",
+    "cosmic-cowboy-flavor-quiz": "Cosmic Cowboy Flavor Quiz",
+    "cosmic-cowboy-gift-box": "Cosmic Cowboy Gift Box Builder"
   },
   "categories": {
     "gta6-dice-mosaic": [
@@ -92,6 +107,51 @@
     ],
     "bbq-smoker-planner": [
       "Tools"
+    ],
+    "grok-bot-builder": [
+      "Tools"
+    ],
+    "prompt-builder": [
+      "Tools"
+    ],
+    "bot-team-map": [
+      "Tools"
+    ],
+    "disney-quote-generator": [
+      "Games"
+    ],
+    "disney-who-said-it": [
+      "Games"
+    ],
+    "disney-movie-night-picker": [
+      "Games"
+    ],
+    "cosmic-cowboy-ios": [
+      "Local"
+    ],
+    "dry-mix-recipe-scaler": [
+      "Local"
+    ],
+    "market-day-checklist": [
+      "Local"
+    ],
+    "gta6-collectibles-tracker": [
+      "Games"
+    ],
+    "gta6-completion-planner": [
+      "Games"
+    ],
+    "gta6-garage-tracker": [
+      "Games"
+    ],
+    "cosmic-cowboy-recipe-matcher": [
+      "Local"
+    ],
+    "cosmic-cowboy-flavor-quiz": [
+      "Local"
+    ],
+    "cosmic-cowboy-gift-box": [
+      "Local"
     ]
   },
   "pages": {
@@ -113,6 +173,21 @@
     "savings-challenge-maker": "https://bigo47025.github.io/savings-challenge-maker/",
     "bbq-smoker-planner": "https://bigo47025.github.io/bbq-smoker-planner/",
     "cincinnati-explorer": "https://bigo47025.github.io/cincinnati-explorer/",
-    "beat-lab": "https://bigo47025.github.io/beat-lab/"
+    "beat-lab": "https://bigo47025.github.io/beat-lab/",
+    "grok-bot-builder": "https://bigo47025.github.io/grok-bot-builder/",
+    "prompt-builder": "https://bigo47025.github.io/prompt-builder/",
+    "bot-team-map": "https://bigo47025.github.io/bot-team-map/",
+    "disney-quote-generator": "https://bigo47025.github.io/disney-quote-generator/",
+    "disney-who-said-it": "https://bigo47025.github.io/disney-who-said-it/",
+    "disney-movie-night-picker": "https://bigo47025.github.io/disney-movie-night-picker/",
+    "cosmic-cowboy-ios": "https://bigo47025.github.io/cosmic-cowboy-ios/",
+    "dry-mix-recipe-scaler": "https://bigo47025.github.io/dry-mix-recipe-scaler/",
+    "market-day-checklist": "https://bigo47025.github.io/market-day-checklist/",
+    "gta6-collectibles-tracker": "https://bigo47025.github.io/gta6-collectibles-tracker/",
+    "gta6-completion-planner": "https://bigo47025.github.io/gta6-completion-planner/",
+    "gta6-garage-tracker": "https://bigo47025.github.io/gta6-garage-tracker/",
+    "cosmic-cowboy-recipe-matcher": "https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/",
+    "cosmic-cowboy-flavor-quiz": "https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/",
+    "cosmic-cowboy-gift-box": "https://bigo47025.github.io/cosmic-cowboy-gift-box/"
   }
 }

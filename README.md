@@ -101,4 +101,4 @@ project-roadmap/
 
 Released under the [MIT License](LICENSE).
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
