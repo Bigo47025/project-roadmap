@@ -40,7 +40,8 @@
   "cosmic-cowboy-gift-box": "Cosmic Cowboy Gift Box Builder",
   "job-finder-extension": "Job Finder Extension",
   "job-post-decoder": "Job Post Decoder",
-  "interview-prep-cards": "Interview Prep Cards"
+  "interview-prep-cards": "Interview Prep Cards",
+  "grok-career-coach": "Grok Career Coach"
  },
  "categories": {
   "gta6-dice-mosaic": [
@@ -164,6 +165,9 @@
   ],
   "interview-prep-cards": [
    "Tools"
+  ],
+  "grok-career-coach": [
+   "Tools"
   ]
  },
  "pages": {
@@ -200,6 +204,7 @@
   "gta6-garage-tracker": "https://bigo47025.github.io/gta6-garage-tracker/",
   "cosmic-cowboy-recipe-matcher": "https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/",
   "cosmic-cowboy-flavor-quiz": "https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/",
-  "cosmic-cowboy-gift-box": "https://bigo47025.github.io/cosmic-cowboy-gift-box/"
+  "cosmic-cowboy-gift-box": "https://bigo47025.github.io/cosmic-cowboy-gift-box/",
+  "grok-career-coach": "https://bigo47025.github.io/grok-career-coach/"
  }
 }
