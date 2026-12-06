@@ -19,6 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="expect" href="#ready-mark" blocking="render">
 </head>
 <body>
   <header class="hero">
@@ -30,7 +31,7 @@
     </div>
   </header>
 
-  <div class="wrap">
+  <main class="wrap">
     <p class="banner" id="banner" hidden></p>
 
     <section class="block" id="progress-section" hidden>
@@ -55,11 +56,12 @@
       <div class="grid" id="grid"></div>
       <p class="empty" id="empty" hidden>No projects match that filter or search.</p>
     </section>
-  </div>
+  </main>
 
   <footer class="wrap foot">
     <p>Project list comes from the public <a href="https://docs.github.com/en/rest/repos/repos">GitHub REST API</a> for <a href="https://github.com/Bigo47025">Bigo47025</a>, plus a <code>data/status.json</code> file in this repo for work still in progress. If GitHub rate-limits the request, the page falls back to a saved copy. <a href="https://github.com/Bigo47025/project-roadmap">Source code</a> · MIT license.</p>
   </footer>
   <script src="assets/js/app.js"></script>
+  <div id="ready-mark" hidden></div>
 </body>
 </html>
